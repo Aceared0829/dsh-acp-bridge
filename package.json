@@ -22,7 +22,7 @@
                  "url":  "https://github.com/Aceared0829/dsh-acp-bridge/issues"
              },
     "author":  "Aceared0829",
-    "license":  "MIT",
+    "license":  "SEE LICENSE IN LICENSE",
     "type":  "module",
     "main":  "lib/index.js",
     "exports":  {

@@ -162,4 +162,4 @@ WebSocket client through the handshake, so a wiring regression fails there rathe
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) applies to the project-owned work. Earlier versions remain available under the terms under which they were received.
